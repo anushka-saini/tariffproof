@@ -1,0 +1,9 @@
+name,value,unit,rule,page
+max_load,75,kW,R1,370
+fixed,350.00,Rs/kW/month,R2,371
+energy,9.00,Rs/kWh,R3,371
+min_pct,75,% of contracted load,R5,354
+kva_from,10,kW,R7,352
+pf,0.90,power factor,R8,353
+excess_pct,200,% of normal rate,R10,355
+disc_pct,10,% of fixed and energy,R11,360

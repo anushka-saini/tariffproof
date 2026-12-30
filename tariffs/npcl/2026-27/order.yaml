@@ -1,0 +1,8 @@
+supplier: Noida Power Company Limited
+petition: 2330/2025
+order_date: 2026-07-02
+url: https://www.uperc.org/App_File/NPCL_TariffOrder-pdf72202632005PM.pdf
+sha256: ff36813e2671e0498b78784afec73f548626d9779af8d1c1bb79585a4e174b1a
+
+# exact start day not confirmed, so only accept bills from August
+safe_from: 2026-08-01
